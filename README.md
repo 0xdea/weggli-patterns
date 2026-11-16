@@ -3,9 +3,8 @@
 [![](https://img.shields.io/github/stars/0xdea/weggli-patterns.svg?style=flat&color=yellow)](https://github.com/0xdea/weggli-patterns)
 [![](https://img.shields.io/github/forks/0xdea/weggli-patterns.svg?style=flat&color=green)](https://github.com/0xdea/weggli-patterns)
 [![](https://img.shields.io/github/watchers/0xdea/weggli-patterns.svg?style=flat&color=red)](https://github.com/0xdea/weggli-patterns)
-[![](https://img.shields.io/badge/weggli-0.2.4-violet)](https://github.com/weggli-rs/weggli)
-[![](https://img.shields.io/badge/twitter-%400xdea-blue.svg)](https://twitter.com/0xdea)
-[![](https://img.shields.io/badge/mastodon-%40raptor-purple.svg)](https://infosec.exchange/@raptor)
+[![](https://img.shields.io/badge/weggli-0.2.4-purple)](https://github.com/weggli-rs/weggli)
+[![](https://img.shields.io/badge/mastodon-%40raptor-blue.svg)](https://infosec.exchange/@raptor)
 
 > "No one cares about the old scene people anymore, I’m sure,  
 > bunch of old people grepping for the last of the memcpy."
